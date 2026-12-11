@@ -1,5 +1,5 @@
 {
-    "version": "2026.11.3",
+    "version": "2026.12.1",
     "description": "An application that comes with set of tools used for penetration and security testing of web applications.",
     "homepage": "https://portswigger.net/burp",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://portswigger.net/burp/releases/download?product=desktop&version=2026.11.3&type=WindowsX64#/setup.exe",
-            "hash": "f7537619ca466914042ea63e7bb53471a4ab4487b51d53e7db3389a9463a5158"
+            "url": "https://portswigger.net/burp/releases/download?product=desktop&version=2026.12.1&type=WindowsX64#/setup.exe",
+            "hash": "82d6cfc6af687ae2902e8a5e636ac658228299a7d6837d76934a28cfd5fc94e4"
         },
         "arm64": {
-            "url": "https://portswigger.net/burp/releases/download?product=desktop&version=2026.11.3&type=WindowsArm64#/setup.exe",
-            "hash": "797c9c6de1cd082e3fc6b6adf8f0c764afc2867395eba9f02b8fbd28a62e2094"
+            "url": "https://portswigger.net/burp/releases/download?product=desktop&version=2026.12.1&type=WindowsArm64#/setup.exe",
+            "hash": "92ee50a771c091380d852b3d0c544a9ab3822f38845d84c79719c283982abdb2"
         }
     },
     "post_install": [
